@@ -2,7 +2,7 @@
 * El archivo REDME.md no se toca. Es de uso exclusivo del equipo de documentación. Esta reservado con un .gitignore en el master por lo que no es necesario removerlo en su branch.
 * Para los documentos editables, tanto de maquetado como de codigo, se debe agregar estilos y codigos uno debajo de otro, con su respectivo comentario como cabecera:
 
-**HTML**
+####HTML
 `<!-- Botones con parametros para bla, bla,bla... -->`
 `<div id="divUno">Primer Div</div><button onclick="cambiarContenido('divUno','¡Hola a todes!');">Cambiar</button`
 **CSS**
