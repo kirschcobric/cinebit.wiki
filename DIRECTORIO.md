@@ -2,7 +2,7 @@
 
 * Cristian: **CristinRojas6**
 * Juan: **juavauj**
-* David C:
+* David C: 
 * Nicolás: **namadom**
 * Pablo Romano: **PabloRomano45** 
 * Andrés Martinez:
