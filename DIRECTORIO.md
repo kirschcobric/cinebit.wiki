@@ -7,7 +7,7 @@
 * Pablo Romano: **PabloRomano45** 
 * Andrés Martinez:
 * Jorge Rojas:
-* María Castro: **mariaefew**
+* María Castro: **mariaefew1**
 * Oscar fuentes: **Oscarivan-dot**
 * CristianArevalo: **tiancamilo01**
 * Camilo P: **Kamilo24**
