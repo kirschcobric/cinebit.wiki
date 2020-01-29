@@ -3,14 +3,19 @@
 * Para los documentos editables, tanto de maquetado como de codigo, se debe agregar estilos y codigos uno debajo de otro, con su respectivo comentario como cabecera:
 
 ###HTML
+
 `<!-- Botones con parametros para bla, bla,bla... -->`
 `<div id="divUno">Primer Div</div><button onclick="cambiarContenido('divUno','¡Hola a todes!');">Cambiar</button`
+
 ###CSS
+
 `/*Color del titulo principal del...bla,bla,bla  */`
 `body {`
   `background-color: lightblue;`
 `}`
+
 ###JAVASCRIPT
+
 `/*Evento para cambier el contenido de... bla,bla,bla `
     `function cambiarContenido (){`
         `document.getElementById('divUno').innerHTML="Cambio de contenido";`
