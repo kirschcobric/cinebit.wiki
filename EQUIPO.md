@@ -1,0 +1,14 @@
+# EQUIPO DE PROYECTO
+
+* Cristian: **CristinRojas6**
+* Juan: **juavauj**
+* David C:
+* Nicolás: **namadom**
+* Pablo Romano: **PabloRomano45** 
+* Andrés Martinez:
+* Jorge Rojas:
+* María Castro: **mariaefew**
+* Oscar fuentes: **Oscarivan-dot**
+* CristianArevalo: **tiancamilo01**
+* Camilo P: **Kamilo24**
+* Kirsch Cobric: **kirschcobric**
