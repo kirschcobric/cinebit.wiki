@@ -1,9 +1,9 @@
 # ACUERDOS
 
-## Gestión de archivo
+## a.Gestión de archivo
 * Consideramos una Plantilla de proyecto para tener un lugar para cada aporte.
 
-## Github
+## b.Github
 * El archivo REDME.md no se toca. Es de uso exclusivo del equipo de documentación. Esta reservado con un .gitignore en el master por lo que no es necesario removerlo en su branch.
 * Para los documentos editables, tanto de maquetado como de codigo, se debe agregar estilos y codigos uno debajo de otro, con su respectivo comentario como cabecera:
 
