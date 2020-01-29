@@ -1,4 +1,4 @@
 * [HOME](https://github.com/kirschcobric/cinebit/wiki)
 * [AGENDA](https://github.com/kirschcobric/cinebit/wiki/AGENDA-GENERAL)
 * PROTOCOLOS
-* EQUIPO
+* [EQUIPO](https://github.com/kirschcobric/cinebit/wiki/DIRECTORIO)
