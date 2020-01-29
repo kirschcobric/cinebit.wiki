@@ -1,4 +1,4 @@
-* [portada](https://github.com/kirschcobric/cinebit/wiki)
+* [HOME](https://github.com/kirschcobric/cinebit/wiki)
 * PROTOCOLOS
 * AGENDA
 * EQUIPO
