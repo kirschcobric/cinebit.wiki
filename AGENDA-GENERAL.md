@@ -1,6 +1,6 @@
-### Cronograma de revisión y merge.
+## Cronograma de revisión y merge.
 
-*    **Jueves 30**
+### Jueves 30
 
 *    **18 hrs**:  _cierre de modificaciones._
 
