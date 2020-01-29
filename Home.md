@@ -1,4 +1,7 @@
-Bienvedides a la Wiki del proyecto Cinebit.
+> Bienvenides a la Wiki del proyecto Cinebit.
+
+(AQUI FOTO DE EQUIP0)
+***
 
 Este es un proyecto de grupo para aplicar los conocimientos adquiridos durante las dos primeras semanas del bootcapm de fundamentos de programación y desarrollo web.
 
