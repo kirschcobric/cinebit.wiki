@@ -4,7 +4,7 @@
 
 *    **18 hrs**:  _cierre de modificaciones._
 
-*    **21 hrs**: _marge master_
+*    **21 hrs**: _merge master_
 
 ### Viernes 31
 
