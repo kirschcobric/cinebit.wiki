@@ -1,6 +1,6 @@
 # EQUIPO DE PROYECTO
 
-* Cristian: **CristinRojas6**
+* Cristian: **CristianRojas6**
 * Juan: **juavauj**
 * David C: 
 * Nicolás: **namadom**
