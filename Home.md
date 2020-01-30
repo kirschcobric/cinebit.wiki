@@ -2,6 +2,7 @@
 
 (AQUI FOTO DE EQUIP0)
 ***
+[https://kirschcobric.github.io/cinebit/](Estado del proyecto)
 
 Este es un proyecto de grupo para aplicar los conocimientos adquiridos durante las dos primeras semanas del bootcapm de fundamentos de programación y desarrollo web.
 
