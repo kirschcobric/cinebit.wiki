@@ -7,11 +7,11 @@ Este es un proyecto de grupo para aplicar los conocimientos adquiridos durante l
 
 ### Menú
 
-[GENERALIDADES](https://github.com/kirschcobric/cinebit/wiki/1.-GENERALIDADES)
+1. [GENERALIDADES](https://github.com/kirschcobric/cinebit/wiki/1.-GENERALIDADES)
 
-[FLUJO DE TRABAJO](https://github.com/kirschcobric/cinebit/wiki/2.-FLUJO-DE-TRABAJO)
+2. [FLUJO DE TRABAJO](https://github.com/kirschcobric/cinebit/wiki/2.-FLUJO-DE-TRABAJO)
 
-[DESARROLLO](https://github.com/kirschcobric/cinebit/wiki/3.-DESARROLLO)
+3. [DESARROLLO](https://github.com/kirschcobric/cinebit/wiki/3.-DESARROLLO)
 * [DIRECCIÓN](https://github.com/kirschcobric/cinebit/wiki/DIRECCI%C3%93N)
 * [DOCUMENTACIÓN](https://github.com/kirschcobric/cinebit/wiki/DOCUMENTACI%C3%93N)
 * [MAQUETACIÓN](https://github.com/kirschcobric/cinebit/wiki/MAQUETACI%C3%93N)
