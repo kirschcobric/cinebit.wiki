@@ -2,7 +2,7 @@
 
 ![Equipo](https://i.imgur.com/SY4Hvt4.png)
 
-[https://kirschcobric.github.io/cinebit/](Estado del proyecto)
+Estado del proyecto: [https://kirschcobric.github.io/cinebit/](https://kirschcobric.github.io/cinebit/)
 
 Este es un proyecto de grupo para aplicar los conocimientos adquiridos durante las dos primeras semanas del bootcapm de fundamentos de programación y desarrollo web.
 
